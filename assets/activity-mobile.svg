@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="560" viewBox="0 0 440 560">
+<title>GitHub activity for 365 days through 2026-12-14</title>
+<rect width="440" height="560" rx="18" fill="#0c121d"/>
+<g font-family="Arial, sans-serif">
+<text x="30" y="39" font-size="22" fill="#eef4ff" text-anchor="start">Last 365 days</text>
+<text x="410" y="39" font-size="20" fill="#83bbff" text-anchor="end">Through 14 Dec 2026</text>
+<text x="30" y="97" font-size="41" fill="#f5f8ff" text-anchor="start">49</text>
+<text x="30" y="125" font-size="20" fill="#bbcbe0" text-anchor="start">Contributions</text>
+<text x="222" y="97" font-size="41" fill="#f5f8ff" text-anchor="start">4</text>
+<text x="222" y="125" font-size="20" fill="#bbcbe0" text-anchor="start">Active days</text>
+<text x="30" y="193" font-size="41" fill="#f5f8ff" text-anchor="start">3d</text>
+<text x="30" y="221" font-size="20" fill="#bbcbe0" text-anchor="start">Ending streak</text>
+<text x="222" y="193" font-size="41" fill="#f5f8ff" text-anchor="start">3d</text>
+<text x="222" y="221" font-size="20" fill="#bbcbe0" text-anchor="start">Best streak</text>
+<g transform="translate(0 96)">
+<text x="30" y="175" font-size="20" fill="#bbcbe0" text-anchor="start">Daily activity · last 28 days</text>
+<text x="410" y="175" font-size="20" fill="#83bbff" text-anchor="end">Peak: 44</text>
+<rect x="30.0" y="269" width="10" height="2" fill="#405069"/>
+<rect x="43.7" y="269" width="10" height="2" fill="#405069"/>
+<rect x="57.4" y="269" width="10" height="2" fill="#405069"/>
+<rect x="71.1" y="269" width="10" height="2" fill="#405069"/>
+<rect x="84.8" y="269" width="10" height="2" fill="#405069"/>
+<rect x="98.5" y="269" width="10" height="2" fill="#405069"/>
+<rect x="112.2" y="269" width="10" height="2" fill="#405069"/>
+<rect x="125.9" y="269" width="10" height="2" fill="#405069"/>
+<rect x="139.6" y="269" width="10" height="2" fill="#405069"/>
+<rect x="153.3" y="269" width="10" height="2" fill="#405069"/>
+<rect x="167.0" y="269" width="10" height="2" fill="#405069"/>
+<rect x="180.7" y="269" width="10" height="2" fill="#405069"/>
+<rect x="194.4" y="269" width="10" height="2" fill="#405069"/>
+<rect x="208.1" y="269" width="10" height="2" fill="#405069"/>
+<rect x="221.9" y="269" width="10" height="2" fill="#405069"/>
+<rect x="235.6" y="269" width="10" height="2" fill="#405069"/>
+<rect x="249.3" y="269" width="10" height="2" fill="#405069"/>
+<rect x="263.0" y="269" width="10" height="2" fill="#405069"/>
+<rect x="276.7" y="269" width="10" height="2" fill="#405069"/>
+<rect x="290.4" y="269" width="10" height="2" fill="#405069"/>
+<rect x="304.1" y="269" width="10" height="2" fill="#405069"/>
+<rect x="317.8" y="269" width="10" height="2" fill="#405069"/>
+<rect x="331.5" y="269" width="10" height="2" fill="#405069"/>
+<rect x="331.5" y="265.55" width="10" height="3.45" fill="#67a9ff"><title>2026-12-09: 2</title></rect>
+<rect x="345.2" y="269" width="10" height="2" fill="#405069"/>
+<rect x="358.9" y="269" width="10" height="2" fill="#405069"/>
+<rect x="372.6" y="269" width="10" height="2" fill="#405069"/>
+<rect x="372.6" y="267.27" width="10" height="1.73" fill="#67a9ff"><title>2026-12-12: 1</title></rect>
+<rect x="386.3" y="269" width="10" height="2" fill="#405069"/>
+<rect x="386.3" y="265.55" width="10" height="3.45" fill="#67a9ff"><title>2026-12-13: 2</title></rect>
+<rect x="400.0" y="269" width="10" height="2" fill="#405069"/>
+<rect x="400.0" y="193.0" width="10" height="76.0" fill="#67a9ff"><title>2026-12-14: 44</title></rect>
+<text x="30" y="316" font-size="20" fill="#bbcbe0" text-anchor="start">Public code by size · excluding forks</text>
+<rect x="30.00" y="335" width="195.98" height="12" fill="#72b2ff"/>
+<text x="30" y="382" font-size="19" fill="#72b2ff" text-anchor="start">JavaScript 51.6%</text>
+<rect x="225.98" y="335" width="134.79" height="12" fill="#c9d9eb"/>
+<text x="222" y="382" font-size="19" fill="#c9d9eb" text-anchor="start">Python 35.5%</text>
+<rect x="360.76" y="335" width="20.16" height="12" fill="#919eea"/>
+<text x="30" y="422" font-size="19" fill="#919eea" text-anchor="start">HTML 5.3%</text>
+<rect x="380.92" y="335" width="29.08" height="12" fill="#8fcacb"/>
+<text x="222" y="422" font-size="19" fill="#8fcacb" text-anchor="start">Other 7.7%</text>
+</g>
+</g>
+</svg>
