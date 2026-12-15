@@ -41,6 +41,9 @@ A controlled migration misclassified fees on **870 of 1,000 NYC taxi trips** wit
 
 ## GitHub activity
 
-![Dated GitHub contributions, streaks, daily activity and language distribution](assets/activity.svg)
+<picture>
+  <source media="(max-width: 720px)" srcset="assets/activity-mobile.svg">
+  <img src="assets/activity.svg" alt="Dated GitHub contributions, streaks, daily activity and language distribution">
+</picture>
 
 [How the snapshot is calculated](scripts/activity.py) · [Contact me](mailto:irfanfaizal368@gmail.com)

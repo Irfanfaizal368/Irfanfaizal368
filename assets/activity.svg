@@ -16,36 +16,36 @@
 <text x="770" y="175" font-size="20" fill="#83bbff" text-anchor="end">Peak: 44</text>
 <rect x="30.0" y="269" width="21" height="2" fill="#405069"/>
 <rect x="56.6" y="269" width="21" height="2" fill="#405069"/>
-<rect x="83.2" y="269" width="21" height="2" fill="#405069"/>
-<rect x="109.8" y="269" width="21" height="2" fill="#405069"/>
-<rect x="136.4" y="269" width="21" height="2" fill="#405069"/>
-<rect x="163.0" y="269" width="21" height="2" fill="#405069"/>
-<rect x="189.6" y="269" width="21" height="2" fill="#405069"/>
-<rect x="216.2" y="269" width="21" height="2" fill="#405069"/>
-<rect x="242.8" y="269" width="21" height="2" fill="#405069"/>
-<rect x="269.4" y="269" width="21" height="2" fill="#405069"/>
-<rect x="296.0" y="269" width="21" height="2" fill="#405069"/>
-<rect x="322.6" y="269" width="21" height="2" fill="#405069"/>
-<rect x="349.2" y="269" width="21" height="2" fill="#405069"/>
-<rect x="375.8" y="269" width="21" height="2" fill="#405069"/>
-<rect x="402.4" y="269" width="21" height="2" fill="#405069"/>
-<rect x="429.0" y="269" width="21" height="2" fill="#405069"/>
-<rect x="455.6" y="269" width="21" height="2" fill="#405069"/>
-<rect x="482.2" y="269" width="21" height="2" fill="#405069"/>
-<rect x="508.8" y="269" width="21" height="2" fill="#405069"/>
-<rect x="535.4" y="269" width="21" height="2" fill="#405069"/>
-<rect x="562.0" y="269" width="21" height="2" fill="#405069"/>
-<rect x="588.6" y="269" width="21" height="2" fill="#405069"/>
-<rect x="615.2" y="269" width="21" height="2" fill="#405069"/>
-<rect x="615.2" y="265.55" width="21" height="3.45" fill="#67a9ff"><title>2026-12-09: 2</title></rect>
-<rect x="641.8" y="269" width="21" height="2" fill="#405069"/>
-<rect x="668.4" y="269" width="21" height="2" fill="#405069"/>
-<rect x="695.0" y="269" width="21" height="2" fill="#405069"/>
-<rect x="695.0" y="267.27" width="21" height="1.73" fill="#67a9ff"><title>2026-12-12: 1</title></rect>
-<rect x="721.6" y="269" width="21" height="2" fill="#405069"/>
-<rect x="721.6" y="265.55" width="21" height="3.45" fill="#67a9ff"><title>2026-12-13: 2</title></rect>
-<rect x="748.2" y="269" width="21" height="2" fill="#405069"/>
-<rect x="748.2" y="193.0" width="21" height="76.0" fill="#67a9ff"><title>2026-12-14: 44</title></rect>
+<rect x="83.3" y="269" width="21" height="2" fill="#405069"/>
+<rect x="109.9" y="269" width="21" height="2" fill="#405069"/>
+<rect x="136.5" y="269" width="21" height="2" fill="#405069"/>
+<rect x="163.1" y="269" width="21" height="2" fill="#405069"/>
+<rect x="189.8" y="269" width="21" height="2" fill="#405069"/>
+<rect x="216.4" y="269" width="21" height="2" fill="#405069"/>
+<rect x="243.0" y="269" width="21" height="2" fill="#405069"/>
+<rect x="269.7" y="269" width="21" height="2" fill="#405069"/>
+<rect x="296.3" y="269" width="21" height="2" fill="#405069"/>
+<rect x="322.9" y="269" width="21" height="2" fill="#405069"/>
+<rect x="349.6" y="269" width="21" height="2" fill="#405069"/>
+<rect x="376.2" y="269" width="21" height="2" fill="#405069"/>
+<rect x="402.8" y="269" width="21" height="2" fill="#405069"/>
+<rect x="429.4" y="269" width="21" height="2" fill="#405069"/>
+<rect x="456.1" y="269" width="21" height="2" fill="#405069"/>
+<rect x="482.7" y="269" width="21" height="2" fill="#405069"/>
+<rect x="509.3" y="269" width="21" height="2" fill="#405069"/>
+<rect x="536.0" y="269" width="21" height="2" fill="#405069"/>
+<rect x="562.6" y="269" width="21" height="2" fill="#405069"/>
+<rect x="589.2" y="269" width="21" height="2" fill="#405069"/>
+<rect x="615.9" y="269" width="21" height="2" fill="#405069"/>
+<rect x="615.9" y="265.55" width="21" height="3.45" fill="#67a9ff"><title>2026-12-09: 2</title></rect>
+<rect x="642.5" y="269" width="21" height="2" fill="#405069"/>
+<rect x="669.1" y="269" width="21" height="2" fill="#405069"/>
+<rect x="695.7" y="269" width="21" height="2" fill="#405069"/>
+<rect x="695.7" y="267.27" width="21" height="1.73" fill="#67a9ff"><title>2026-12-12: 1</title></rect>
+<rect x="722.4" y="269" width="21" height="2" fill="#405069"/>
+<rect x="722.4" y="265.55" width="21" height="3.45" fill="#67a9ff"><title>2026-12-13: 2</title></rect>
+<rect x="749.0" y="269" width="21" height="2" fill="#405069"/>
+<rect x="749.0" y="193.0" width="21" height="76.0" fill="#67a9ff"><title>2026-12-14: 44</title></rect>
 <text x="30" y="316" font-size="20" fill="#bbcbe0" text-anchor="start">Languages by code size · public, non-fork repositories</text>
 <rect x="30.00" y="335" width="381.64" height="12" fill="#72b2ff"/>
 <text x="30" y="382" font-size="19" fill="#72b2ff" text-anchor="start">JavaScript 51.6%</text>
