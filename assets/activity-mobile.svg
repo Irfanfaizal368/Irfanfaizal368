@@ -48,14 +48,14 @@
 <rect x="400.0" y="269" width="10" height="2" fill="#405069"/>
 <rect x="400.0" y="193.0" width="10" height="76.0" fill="#67a9ff"><title>2026-12-14: 44</title></rect>
 <text x="30" y="316" font-size="20" fill="#bbcbe0" text-anchor="start">Public code by size · excluding forks</text>
-<rect x="30.00" y="335" width="195.98" height="12" fill="#72b2ff"/>
-<text x="30" y="382" font-size="19" fill="#72b2ff" text-anchor="start">JavaScript 51.6%</text>
-<rect x="225.98" y="335" width="134.79" height="12" fill="#c9d9eb"/>
-<text x="222" y="382" font-size="19" fill="#c9d9eb" text-anchor="start">Python 35.5%</text>
-<rect x="360.76" y="335" width="20.16" height="12" fill="#919eea"/>
+<rect x="30.00" y="335" width="194.60" height="12" fill="#72b2ff"/>
+<text x="30" y="382" font-size="19" fill="#72b2ff" text-anchor="start">JavaScript 51.2%</text>
+<rect x="224.60" y="335" width="136.51" height="12" fill="#c9d9eb"/>
+<text x="222" y="382" font-size="19" fill="#c9d9eb" text-anchor="start">Python 35.9%</text>
+<rect x="361.11" y="335" width="20.02" height="12" fill="#919eea"/>
 <text x="30" y="422" font-size="19" fill="#919eea" text-anchor="start">HTML 5.3%</text>
-<rect x="380.92" y="335" width="29.08" height="12" fill="#8fcacb"/>
-<text x="222" y="422" font-size="19" fill="#8fcacb" text-anchor="start">Other 7.7%</text>
+<rect x="381.13" y="335" width="28.87" height="12" fill="#8fcacb"/>
+<text x="222" y="422" font-size="19" fill="#8fcacb" text-anchor="start">Other 7.6%</text>
 </g>
 </g>
 </svg>
