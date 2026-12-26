@@ -1,34 +1,53 @@
-![Irfan Faizal — Applied AI and machine learning, retrieval, evaluation and backend systems](assets/irfan.png)
+<picture>
+  <source media="(max-width: 720px)" srcset="assets/irfan-mobile.png">
+  <img src="assets/irfan.png" alt="Irfan Faizal · Applied AI and machine learning">
+</picture>
 
-**Aspiring AI & Machine Learning Engineer** · [Portfolio](https://irfanfaizal-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/irfan-faizal/) · [Email](mailto:irfanfaizal368@gmail.com)
+**[Portfolio](https://irfanfaizal-portfolio.vercel.app/)** · [Notes](https://irfanfaizal-portfolio.vercel.app/engineering-notes) · [LinkedIn](https://www.linkedin.com/in/irfan-faizal/) · [Email](mailto:irfanfaizal368@gmail.com)
 
-I build systems that search contracts, evaluate language models and catch reporting errors. My focus is deciding **what a model should interpret and what code should verify**.
+I’m **Irfan**, a computer science graduate building AI search and evaluation tools in Python. I like finding the mistakes that hide behind a high accuracy score or a balanced report.
 
-B.Tech in Computer Science and Engineering · SCMS School of Engineering & Technology · **CGPA 8.7**
+## Selected projects
 
-## Selected work
+<a href="https://irfanfaizal368.github.io/llm-evaluation-lab/"><img align="right" width="23%" src="assets/model-desk.png" alt="Replay the Model Desk evaluation"></a>
+
+### [Model Desk](https://github.com/Irfanfaizal368/llm-evaluation-lab) · LLM&nbsp;evaluation
+
+Could a smaller model handle support tickets? Both GPT-OSS models routed **48 of 50** synthetic tickets correctly. The 20B model got the refund status right **21 times** compared with **49** for 120B, so the switch failed the release check.
+
+**[Replay the evaluation](https://irfanfaizal368.github.io/llm-evaluation-lab/)** · [Inspect predictions](https://github.com/Irfanfaizal368/llm-evaluation-lab/blob/main/web/challenge.json)
+
+<a href="https://contract-intelligence-engine.onrender.com/"><img align="right" width="23%" src="assets/contract.png" alt="Try the Contract Intelligence demo"></a>
 
 ### [Contract Intelligence](https://github.com/Irfanfaizal368/contract-intelligence-engine) · Document RAG
 
-Find a clause and check each quote against the contract. On 1,243 answerable CUAD questions, adding dense retrieval and reranking raised **Recall@10 from 74.3% to 79.6%** locally.
+Ask whether a contract renews automatically and see the exact clause. On 1,243 answerable CUAD questions, adding embeddings and reranking to keyword search raised local **Recall@10 from 74.3% to 79.6%**.
 
-[Try the BM25 demo](https://contract-intelligence-engine.onrender.com/) · [Compare retrieval methods](https://github.com/Irfanfaizal368/contract-intelligence-engine/blob/main/eval/results/cuad_retrieval.json)
+**[Try the BM25 demo](https://contract-intelligence-engine.onrender.com/)** · [Compare results](https://github.com/Irfanfaizal368/contract-intelligence-engine/blob/main/eval/results/cuad_retrieval.json)
 
-### [Model Desk](https://github.com/Irfanfaizal368/llm-evaluation-lab) · LLM evaluation & ML
+<a href="https://github.com/Irfanfaizal368/pipeline-rescue/blob/main/evidence/demo.mp4"><img align="right" width="23%" src="assets/pipeline.png" alt="Watch the Pipeline Rescue demo"></a>
 
-Both models routed 48 of 50 synthetic tickets correctly. The cheaper model reported the correct refund status **21 times versus 49**, so the release stayed on hold.
+### [Pipeline Rescue](https://github.com/Irfanfaizal368/pipeline-rescue) · Data&nbsp;quality
 
-[Replay the decisions](https://irfanfaizal368.github.io/llm-evaluation-lab/) · [Inspect predictions](https://github.com/Irfanfaizal368/llm-evaluation-lab/blob/main/web/challenge.json) · [SVM vs. CNN on 77 intents](https://github.com/Irfanfaizal368/llm-evaluation-lab/blob/37ac25e70b40b0ca63e7d3f2df6694bee73be9c1/docs/training.md)
+A simulated migration put fees in the wrong category on **870 of 1,000 NYC taxi trips**. The total still matched. My Python checks caught all **24 faulty repairs** in 36 trials before the DuckDB reports could be approved.
 
-### [Pipeline Rescue](https://github.com/Irfanfaizal368/pipeline-rescue) · AI automation
+**[Watch the 52-second demo](https://github.com/Irfanfaizal368/pipeline-rescue/blob/main/evidence/demo.mp4)** · [Review the tests](https://github.com/Irfanfaizal368/pipeline-rescue/blob/main/evidence/repairs.json)
 
-A controlled migration misclassified fees on **870 of 1,000 NYC taxi trips** without changing the total. LangGraph pauses for approval; independent Python checks block incorrect DuckDB exports.
+## More work
 
-[Watch the 52-second demo](https://github.com/Irfanfaizal368/pipeline-rescue/blob/main/evidence/demo.mp4) · [Review the repair tests](https://github.com/Irfanfaizal368/pipeline-rescue/blob/main/evidence/repairs.json)
+- **[Relay](https://github.com/Irfanfaizal368/returns-refunds-agent)** tracks refunds through late or duplicate notifications. [Watch the Stripe test](https://github.com/Irfanfaizal368/returns-refunds-agent/blob/main/docs/a110-stripe-test.mp4)
+- **[Coolline](https://github.com/Irfanfaizal368/business-ai-operator)** confirmed one booking when [16 requests competed for one slot](https://github.com/Irfanfaizal368/business-ai-operator/blob/main/evidence/race.json).
+- **[MarketLens](https://github.com/Irfanfaizal368/market-lens)** replays price dips hidden inside a single candlestick.
+- **[Banking77 experiment](https://github.com/Irfanfaizal368/llm-evaluation-lab/blob/37ac25e70b40b0ca63e7d3f2df6694bee73be9c1/docs/training.md)** compares a linear SVM and a PyTorch CNN across 77 banking intents.
 
-**More engineering work** · [Refund recovery with Stripe test mode](https://github.com/Irfanfaizal368/returns-refunds-agent) · [Conflict-safe bookings](https://github.com/Irfanfaizal368/business-ai-operator) · [Streaming charts](https://github.com/Irfanfaizal368/market-lens)
+## Background
 
-## Technical toolkit
+**B.Tech in Computer Science and Engineering** · SCMS School of Engineering & Technology · CGPA 8.69
+
+I work with Python, SQL, FastAPI, PyTorch, scikit-learn, LangChain and LangGraph.
+
+<details>
+<summary>Full toolkit</summary>
 
 | Area | Technologies |
 | :--- | :--- |
@@ -39,11 +58,16 @@ A controlled migration misclassified fees on **870 of 1,000 NYC taxi trips** wit
 | Databases | <img src="assets/postgresql.png" height="27" alt="PostgreSQL"> <img src="assets/mongodb.png" height="27" alt="MongoDB"> |
 | Cloud & tools | <img src="assets/aws.png" height="27" alt="AWS"> <img src="assets/docker.png" height="27" alt="Docker"> <img src="assets/git.png" height="27" alt="Git"> |
 
-## GitHub activity
+</details>
+
+<details>
+<summary>GitHub activity snapshot</summary>
 
 <picture>
   <source media="(max-width: 720px)" srcset="assets/activity-mobile.svg">
   <img src="assets/activity.svg" alt="Dated GitHub contributions, streaks, daily activity and language distribution">
 </picture>
 
-[How the snapshot is calculated](scripts/activity.py) · [Contact me](mailto:irfanfaizal368@gmail.com)
+[How the snapshot is calculated](scripts/activity.py)
+
+</details>
