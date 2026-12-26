@@ -25,17 +25,17 @@ Ask whether a contract renews automatically and see the exact clause. On 1,243 a
 
 **[Try the BM25 demo](https://contract-intelligence-engine.onrender.com/)** · [Compare results](https://github.com/Irfanfaizal368/contract-intelligence-engine/blob/main/eval/results/cuad_retrieval.json)
 
-<a href="https://github.com/Irfanfaizal368/pipeline-rescue/blob/main/evidence/demo.mp4"><img align="right" width="23%" src="assets/pipeline.png" alt="Watch the Pipeline Rescue demo"></a>
+<a href="https://cdn.jsdelivr.net/gh/Irfanfaizal368/pipeline-rescue@e61acfc5fb3110d3abd435d096b049d3619e74e1/evidence/demo.mp4"><img align="right" width="23%" src="assets/pipeline.png" alt="Watch the Pipeline Rescue demo"></a>
 
 ### [Pipeline Rescue](https://github.com/Irfanfaizal368/pipeline-rescue) · Data&nbsp;quality
 
 A simulated migration put fees in the wrong category on **870 of 1,000 NYC taxi trips**. The total still matched. My Python checks caught all **24 faulty repairs** in 36 trials before the DuckDB reports could be approved.
 
-**[Watch the 52-second demo](https://github.com/Irfanfaizal368/pipeline-rescue/blob/main/evidence/demo.mp4)** · [Review the tests](https://github.com/Irfanfaizal368/pipeline-rescue/blob/main/evidence/repairs.json)
+**[Watch the 52-second demo](https://cdn.jsdelivr.net/gh/Irfanfaizal368/pipeline-rescue@e61acfc5fb3110d3abd435d096b049d3619e74e1/evidence/demo.mp4)** · [Review the tests](https://github.com/Irfanfaizal368/pipeline-rescue/blob/main/evidence/repairs.json)
 
 ## More work
 
-- **[Relay](https://github.com/Irfanfaizal368/returns-refunds-agent)** tracks refunds through late or duplicate notifications. [Watch the Stripe test](https://github.com/Irfanfaizal368/returns-refunds-agent/blob/main/docs/a110-stripe-test.mp4)
+- **[Relay](https://github.com/Irfanfaizal368/returns-refunds-agent)** tracks refunds through late or duplicate notifications. [Watch the Stripe test](https://cdn.jsdelivr.net/gh/Irfanfaizal368/returns-refunds-agent@018b7506a1c9b1e47b55c357d07a5042cb291ba2/docs/a110-stripe-test.mp4)
 - **[Coolline](https://github.com/Irfanfaizal368/business-ai-operator)** confirmed one booking when [16 requests competed for one slot](https://github.com/Irfanfaizal368/business-ai-operator/blob/main/evidence/race.json).
 - **[MarketLens](https://github.com/Irfanfaizal368/market-lens)** replays price dips hidden inside a single candlestick.
 - **[Banking77 experiment](https://github.com/Irfanfaizal368/llm-evaluation-lab/blob/37ac25e70b40b0ca63e7d3f2df6694bee73be9c1/docs/training.md)** compares a linear SVM and a PyTorch CNN across 77 banking intents.
