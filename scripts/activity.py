@@ -1,4 +1,4 @@
-"""Refresh with `python3 scripts/activity.py` using GitHub CLI, then review both SVGs.
+"""Refresh with `python3 scripts/activity.py` using GitHub CLI, then review the SVGs and README alt text.
 
 The calendar covers the last 365 complete UTC dates, not a lifetime total.
 Streaks count consecutive days with contributions in that window. The ending
@@ -11,6 +11,7 @@ import json
 import subprocess
 from collections import Counter
 from datetime import datetime, timedelta, timezone
+from html import escape as escape_html
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -82,6 +83,28 @@ def streaks(counts):
     return current, best
 
 
+def language_rows(languages):
+    rows = languages.most_common(3)
+    other = sum(languages.values()) - sum(size for _, size in rows)
+    if other:
+        rows.append(("Other", other))
+    return rows
+
+
+def describe(end, counts, languages):
+    current, best = streaks(counts)
+    total = sum(languages.values())
+    shares = ", ".join(
+        f"{name} {size / total:.1%}" for name, size in language_rows(languages)
+    )
+    return (
+        f"365 days through {end}: {sum(counts)} contributions on {sum(map(bool, counts))} active days. "
+        f"Streaks in days: ending {current}, best {best}. "
+        f"Peak daily contributions in the last 28 days: {max(counts[-28:])}. "
+        f"Public code by size, excluding forks: {shares}."
+    )
+
+
 def render(end, counts, languages, mobile=False):
     current, best = streaks(counts)
     w, h, columns = (440, 560, 2) if mobile else (800, 410, 4)
@@ -150,12 +173,8 @@ def render(end, counts, languages, mobile=False):
         else "Languages by code size · public, non-fork repositories",
     )
     total = sum(languages.values())
-    rows = languages.most_common(3)
-    other = total - sum(size for _, size in rows)
-    if other:
-        rows.append(("Other", other))
     offset = 30
-    for i, (label, size) in enumerate(rows):
+    for i, (label, size) in enumerate(language_rows(languages)):
         width = (w - 60) * size / total
         color = ["#72b2ff", "#c9d9eb", "#919eea", "#8fcacb"][i]
         svg.append(
@@ -178,5 +197,14 @@ if __name__ == "__main__":
     end = datetime.now(timezone.utc).date() - timedelta(days=1)
     assets = Path(__file__).resolve().parents[1] / "assets"
     data = load(end)
+    readme = assets.parent / "README.md"
+    content = readme.read_text(encoding="utf-8")
+    marker = '<img src="assets/activity.svg" alt="'
+    if content.count(marker) != 1:
+        raise ValueError("Expected one activity image in the README")
+    before, after = content.split(marker)
+    _, suffix = after.split('"', 1)
+    updated = before + marker + escape_html(describe(end, *data)) + '"' + suffix
     for name, mobile in [("activity.svg", False), ("activity-mobile.svg", True)]:
         (assets / name).write_text(render(end, *data, mobile=mobile), encoding="utf-8")
+    readme.write_text(updated, encoding="utf-8")

@@ -65,7 +65,7 @@ I work with Python, SQL, FastAPI, PyTorch, scikit-learn, LangChain and LangGraph
 
 <picture>
   <source media="(max-width: 720px)" srcset="assets/activity-mobile.svg">
-  <img src="assets/activity.svg" alt="Dated GitHub contributions, streaks, daily activity and language distribution">
+  <img src="assets/activity.svg" alt="365 days through 2026-12-14: 49 contributions on 4 active days. Streaks in days: ending 3, best 3. Peak daily contributions in the last 28 days: 44. Public code by size, excluding forks: JavaScript 51.2%, Python 35.9%, HTML 5.3%, Other 7.6%.">
 </picture>
 
 [How the snapshot is calculated](scripts/activity.py)
